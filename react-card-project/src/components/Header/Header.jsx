@@ -1,6 +1,6 @@
 import React from 'react'
 import './Header.css'
-import logo from '../../assets/ue_logo.png'
+import logo from '../../assets/spotify-logo.png'
 
 function Header() {
 return(
@@ -20,12 +20,12 @@ return(
                     </li>
                     <li class="link2">
                         <a href="#" class="link">
-                            Blog
+                            Biblioteca
                         </a>
                     </li>
                     <li class="link3">
                         <a href="#" class="link">
-                            Contacto
+                            Cuenta
                         </a>
                     </li>
                 </ul>
@@ -35,4 +35,4 @@ return(
 )
 }
 
-export default Header;
+export default Header
